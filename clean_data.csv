@@ -69,7 +69,6 @@
 68,ORD100318,2024-12-09,CUST2111,40.0,F,Mumbai,Non-stick Cookware,Home & Kitchen,1848.59,3,20,Cash On Delivery,Delivered,2.0,Maharashtra,4.0,4436.62
 69,ORD102717,2024-10-11,CUST2005,38.0,M,Chennai,Power Bank,Electronics,1319.37,1,10,Debit Card,Returned,4.0,Tamil Nadu,6.0,1187.43
 70,ORD101450,2024-11-08,CUST2040,43.0,M,Pune,Fountain Pen,Stationery,395.94,1,5,Credit Card,Delivered,4.0,Maharashtra,8.0,376.14
-71,ORD100259,2024-08-03,CUST1193,30.0,M,Mumbai,Mixer Grinder,Home & Kitchen,3542.46,-1,0,Cash On Delivery,Delivered,4.0,Maharashtra,7.0,3542.46
 72,ORD100375,2024-02-04,CUST1612,38.0,F,Chennai,Running Shoes,Fashion,2636.8,4,5,Debit Card,Delivered,5.0,Tamil Nadu,5.0,10019.84
 73,ORD102160,2024-10-23,CUST1749,34.0,M,Bengaluru,Notebook Pack,Stationery,268.35,1,0,Debit Card,Delivered,3.0,Karnataka,2.0,268.35
 74,ORD102288,2024-12-08,CUST1447,34.0,F,Pune,Bedsheet Set,Home & Kitchen,902.31,1,20,Credit Card,Delivered,3.0,Maharashtra,7.0,721.85
@@ -80,7 +79,6 @@
 79,ORD101966,2024-05-15,CUST1803,28.0,F,Bengaluru,Bluetooth Speaker,Electronics,2096.45,2,5,Debit Card,Delivered,3.0,Karnataka,7.0,3983.25
 80,ORD102054,2024-09-18,CUST1742,27.0,M,Mumbai,Non-stick Cookware,Home & Kitchen,2006.84,3,0,Upi,Delivered,1.0,Maharashtra,2.0,6020.52
 81,ORD100631,2024-04-29,CUST1004,20.0,M,Mumbai,Hair Dryer,Beauty,1392.0,2,5,Debit Card,Delivered,5.0,Maharashtra,4.0,2644.8
-82,ORD100883,2024-10-14,CUST1373,25.0,F,Mumbai,Backpack,Fashion,1227.12,-1,0,Cash On Delivery,Delivered,4.0,Maharashtra,1.0,6135.6
 83,ORD101469,2024-01-23,CUST1545,24.0,F,Pune,Running Shoes,Fashion,2621.89,2,0,Upi,Delivered,4.0,Maharashtra,8.0,5243.78
 84,ORD100206,2024-11-13,CUST2011,29.0,M,Kolkata,Face Wash,Beauty,316.65,1,5,Upi,Delivered,5.0,West Bengal,8.0,300.82
 85,ORD102855,2024-01-29,CUST1133,23.0,M,Pune,Mixer Grinder,Home & Kitchen,3391.06,2,5,Debit Card,Delivered,5.0,Maharashtra,5.0,6443.01
@@ -197,11 +195,9 @@
 196,ORD102644,2024-06-14,CUST1025,21.0,F,Delhi,Power Bank,Electronics,1292.4,1,10,Debit Card,Delivered,3.0,Delhi,7.0,1163.16
 197,ORD102765,2024-07-14,CUST1048,48.0,F,Delhi,Women's Kurti,Fashion,885.17,2,15,Upi,Delivered,3.0,Delhi,5.0,1504.79
 198,ORD100450,2024-12-17,CUST1787,34.0,M,Pune,Fountain Pen,Stationery,372.98,1,0,Upi,Delivered,2.0,Maharashtra,8.0,372.98
-199,ORD101036,2024-11-26,CUST1289,32.0,F,Ahmedabad,Non-stick Cookware,Home & Kitchen,2053.09,-1,15,Credit Card,Delivered,4.0,Gujarat,5.0,1745.13
 200,ORD102696,2024-10-06,CUST2138,41.0,M,Pune,Mixer Grinder,Home & Kitchen,3504.02,2,0,Credit Card,Delivered,4.0,Maharashtra,8.0,7008.04
 201,ORD100427,2024-10-21,CUST2168,36.0,F,Pune,Women's Kurti,Fashion,830.42,1,5,Credit Card,Returned,5.0,Maharashtra,8.0,788.9
 202,ORD102795,2024-12-01,CUST1759,40.0,M,Mumbai,Running Shoes,Fashion,2613.55,1,0,Upi,Delivered,5.0,Maharashtra,8.0,2613.55
-203,ORD101252,2024-01-28,CUST1701,18.0,M,Chennai,Women's Kurti,Fashion,968.26,-1,15,Upi,Delivered,5.0,Tamil Nadu,1.0,823.02
 204,ORD102670,2024-10-16,CUST1827,41.0,F,Chennai,Men's T-Shirt,Fashion,602.02,2,0,Credit Card,Delivered,4.0,Tamil Nadu,3.0,1204.04
 205,ORD102699,2024-10-29,CUST1383,27.0,F,Nagpur,Smartwatch,Electronics,3806.61,3,0,Cash On Delivery,Delivered,5.0,Maharashtra,5.0,11419.83
 206,ORD102556,2024-10-19,CUST1810,34.0,F,Ahmedabad,Denim Jeans,Fashion,1481.0,3,10,Upi,Delivered,1.0,Gujarat,4.0,3998.7
@@ -531,7 +527,6 @@
 530,ORD101435,2024-02-07,CUST1006,26.0,F,Nagpur,Denim Jeans,Fashion,1463.7,1,30,Upi,Delivered,5.0,Maharashtra,8.0,1024.59
 531,ORD102564,2024-10-28,CUST1758,56.0,M,Bengaluru,Moisturiser,Beauty,491.53,1,10,Credit Card,Delivered,4.0,Karnataka,2.0,442.38
 532,ORD100760,2024-03-05,CUST1697,27.0,M,Hyderabad,Power Bank,Electronics,1257.74,2,0,Credit Card,Delivered,5.0,Telangana,4.0,2515.48
-533,ORD102118,2024-07-18,CUST1703,45.0,F,Pune,Denim Jeans,Fashion,1450.6,-1,15,Debit Card,Returned,5.0,Maharashtra,5.0,1233.01
 534,ORD100517,2024-10-03,CUST1100,43.0,M,Bengaluru,Wireless Earbuds,Electronics,2012.81,1,0,Upi,Delivered,5.0,Karnataka,6.0,2012.81
 535,ORD102281,2024-05-09,CUST1884,38.0,F,Pune,Smartwatch,Electronics,3623.35,1,5,Upi,Delivered,3.0,Maharashtra,4.0,3442.18
 536,ORD101227,2024-10-17,CUST2124,27.0,F,Bengaluru,Men's T-Shirt,Fashion,642.81,1,0,Upi,Delivered,4.0,Karnataka,4.0,642.81
@@ -582,7 +577,6 @@
 581,ORD101303,2024-11-23,CUST1504,31.0,F,Chennai,Hair Dryer,Beauty,1493.34,1,0,Upi,Delivered,4.0,Tamil Nadu,4.0,1493.34
 582,ORD101061,2024-09-08,CUST1796,36.0,M,Mumbai,Water Bottle,Home & Kitchen,434.9,1,30,Debit Card,Delivered,3.0,Maharashtra,1.0,304.43
 583,ORD101104,2024-10-10,CUST1555,27.0,F,Pune,Running Shoes,Fashion,2632.78,1,5,Debit Card,Delivered,5.0,Maharashtra,5.0,2501.14
-584,ORD102697,2024-06-01,CUST2013,29.0,M,Kolkata,Wireless Earbuds,Electronics,2022.68,-1,0,Upi,Delivered,2.0,West Bengal,3.0,4045.36
 585,ORD100196,2024-05-05,CUST1146,35.0,M,Hyderabad,Fountain Pen,Stationery,362.82,1,15,Upi,Delivered,4.0,Telangana,4.0,308.4
 586,ORD100661,2024-09-25,CUST1137,33.0,M,Jaipur,Women's Kurti,Fashion,974.74,3,0,Cash On Delivery,Delivered,5.0,Rajasthan,4.0,2924.22
 587,ORD100578,2024-11-23,CUST1154,46.0,F,Chennai,Bedsheet Set,Home & Kitchen,947.95,4,5,Cash On Delivery,Delivered,4.0,Tamil Nadu,8.0,3602.21
@@ -851,7 +845,6 @@
 851,ORD102649,2024-05-01,CUST2065,39.0,M,Jaipur,Running Shoes,Fashion,2408.02,2,0,Upi,Returned,3.0,Rajasthan,2.0,4816.04
 852,ORD102995,2024-08-18,CUST2173,31.0,M,Pune,Wireless Earbuds,Electronics,2058.96,2,30,Net Banking,Delivered,3.0,Maharashtra,4.0,2882.54
 853,ORD100516,2024-11-18,CUST1279,48.0,M,Chennai,Non-stick Cookware,Home & Kitchen,1917.63,1,0,Upi,Delivered,4.0,Tamil Nadu,4.0,1917.63
-854,ORD101870,2024-01-16,CUST1733,43.0,F,Mumbai,Hair Dryer,Beauty,1477.65,-1,0,Credit Card,Returned,1.0,Maharashtra,1.0,1477.65
 855,ORD102510,2024-03-13,CUST1686,27.0,F,Mumbai,Hair Dryer,Beauty,1479.48,3,0,Upi,Delivered,4.0,Maharashtra,6.0,4438.44
 856,ORD102790,2024-11-11,CUST1959,27.0,F,Hyderabad,Water Bottle,Home & Kitchen,363.14,1,0,Upi,Delivered,4.0,Telangana,3.0,363.14
 857,ORD100350,2024-07-14,CUST1299,25.0,M,Pune,Wireless Earbuds,Electronics,2018.46,3,0,Upi,Delivered,5.0,Maharashtra,2.0,6055.38
@@ -868,7 +861,6 @@
 868,ORD101906,2024-04-18,CUST1613,21.0,M,Bengaluru,Backpack,Fashion,1176.53,2,0,Credit Card,Delivered,2.0,Karnataka,3.0,2353.06
 869,ORD100397,2024-03-12,CUST2039,22.0,M,Chennai,Water Bottle,Home & Kitchen,426.51,2,30,Credit Card,Delivered,4.0,Tamil Nadu,7.0,597.11
 870,ORD101972,2024-09-06,CUST1473,37.0,F,Mumbai,Moisturiser,Beauty,450.44,1,0,Credit Card,Delivered,4.0,Maharashtra,7.0,450.44
-871,ORD101838,2024-03-22,CUST1420,29.0,F,Bengaluru,Men's T-Shirt,Fashion,615.98,-1,30,Debit Card,Delivered,5.0,Karnataka,3.0,431.19
 872,ORD101033,2024-11-09,CUST1863,31.0,M,Bengaluru,Non-stick Cookware,Home & Kitchen,1969.24,1,0,Credit Card,Returned,4.0,Karnataka,3.0,1969.24
 873,ORD102038,2024-10-16,CUST1224,34.0,F,Hyderabad,Moisturiser,Beauty,503.01,2,5,Credit Card,Delivered,2.0,Telangana,8.0,955.72
 874,ORD102461,2024-10-03,CUST1878,29.0,M,Pune,Power Bank,Electronics,1237.45,3,0,Upi,Delivered,4.0,Maharashtra,5.0,3712.35
@@ -1042,7 +1034,6 @@
 1042,ORD102416,2024-08-14,CUST1439,30.0,M,Chennai,Wireless Earbuds,Electronics,1901.52,3,10,Cash On Delivery,Delivered,3.0,Tamil Nadu,2.0,5134.1
 1043,ORD100881,2024-11-07,CUST2027,38.0,M,Bengaluru,Men's T-Shirt,Fashion,597.77,1,0,Cash On Delivery,Delivered,5.0,Karnataka,4.0,597.77
 1044,ORD100143,2024-05-29,CUST2056,30.0,F,Jaipur,Men's T-Shirt,Fashion,647.63,2,0,Net Banking,Delivered,4.0,Rajasthan,5.0,1295.26
-1045,ORD100249,2024-01-16,CUST1910,35.0,M,Chennai,Mixer Grinder,Home & Kitchen,3557.58,-1,0,Cash On Delivery,Delivered,5.0,Tamil Nadu,4.0,17787.9
 1046,ORD102254,2024-04-17,CUST1724,29.0,F,Nagpur,Mixer Grinder,Home & Kitchen,3258.8,3,0,Upi,Delivered,3.0,Maharashtra,5.0,9776.4
 1047,ORD101916,2024-04-13,CUST1938,22.0,M,Chennai,Women's Kurti,Fashion,961.31,1,0,Credit Card,Delivered,2.0,Tamil Nadu,8.0,961.31
 1048,ORD101971,2024-12-02,CUST1537,28.0,F,Kolkata,Power Bank,Electronics,1380.47,1,10,Debit Card,Delivered,3.0,West Bengal,5.0,1242.42
@@ -1243,7 +1234,6 @@
 1244,ORD101779,2024-10-14,CUST1703,59.0,M,Hyderabad,Denim Jeans,Fashion,1615.89,1,30,Cash On Delivery,Delivered,5.0,Telangana,2.0,1131.12
 1245,ORD101394,2024-03-19,CUST1628,34.0,F,Chennai,Fountain Pen,Stationery,416.44,1,15,Upi,Delivered,2.0,Tamil Nadu,2.0,353.97
 1246,ORD102402,2024-09-30,CUST1436,40.0,F,Bengaluru,Moisturiser,Beauty,472.77,1,0,Net Banking,Delivered,3.0,Karnataka,1.0,472.77
-1247,ORD102077,2024-06-10,CUST1473,32.0,M,Pune,Moisturiser,Beauty,547.53,-1,5,Cash On Delivery,Delivered,4.0,Maharashtra,2.0,520.15
 1248,ORD102814,2024-10-24,CUST1247,35.0,M,Jaipur,Backpack,Fashion,1170.02,1,5,Upi,Delivered,3.0,Rajasthan,1.0,1111.52
 1249,ORD102992,2024-03-11,CUST1147,28.0,F,Mumbai,Power Bank,Electronics,1217.53,1,15,Cash On Delivery,Delivered,4.0,Maharashtra,2.0,1034.9
 1250,ORD101987,2024-03-18,CUST1674,40.0,M,Bengaluru,Mixer Grinder,Home & Kitchen,3523.6,1,15,Cash On Delivery,Delivered,5.0,Karnataka,4.0,2995.06
@@ -1428,7 +1418,6 @@
 1431,ORD101121,2024-01-31,CUST1742,27.0,F,Pune,Moisturiser,Beauty,516.01,1,5,Cash On Delivery,Delivered,4.0,Maharashtra,3.0,490.21
 1432,ORD102582,2024-04-16,CUST1148,23.0,M,Hyderabad,Women's Kurti,Fashion,862.59,1,10,Upi,Delivered,3.0,Telangana,2.0,776.33
 1433,ORD102052,2024-05-12,CUST1039,32.0,M,Mumbai,Bedsheet Set,Home & Kitchen,931.08,2,15,Upi,Delivered,4.0,Maharashtra,6.0,1582.84
-1434,ORD102076,2024-06-18,CUST1204,43.0,M,Hyderabad,Running Shoes,Fashion,2420.97,-1,5,Credit Card,Delivered,4.0,Telangana,8.0,4599.84
 1435,ORD100282,2024-09-02,CUST1631,32.0,M,Mumbai,Wireless Earbuds,Electronics,1816.26,1,0,Upi,Delivered,5.0,Maharashtra,8.0,1816.26
 1436,ORD100258,2024-03-05,CUST2052,18.0,M,Hyderabad,Face Wash,Beauty,274.89,1,5,Upi,Delivered,3.0,Telangana,4.0,261.15
 1437,ORD100616,2024-04-01,CUST1016,32.0,F,Ahmedabad,Fountain Pen,Stationery,360.45,1,0,Cash On Delivery,Delivered,5.0,Gujarat,2.0,360.45
@@ -1630,7 +1619,6 @@
 1634,ORD102141,2024-10-12,CUST1342,27.0,F,Delhi,Women's Kurti,Fashion,835.95,1,10,Credit Card,Delivered,5.0,Delhi,5.0,752.36
 1635,ORD101046,2024-03-28,CUST1171,45.0,F,Chennai,Fountain Pen,Stationery,385.02,1,0,Upi,Delivered,4.0,Tamil Nadu,1.0,385.02
 1636,ORD102433,2024-10-26,CUST1023,34.0,M,Kolkata,Running Shoes,Fashion,2539.27,1,15,Upi,Delivered,2.0,West Bengal,3.0,2158.38
-1637,ORD102397,2024-04-15,CUST1717,20.0,F,Pune,Hair Dryer,Beauty,1519.61,-1,10,Upi,Delivered,5.0,Maharashtra,8.0,4102.95
 1638,ORD101186,2024-02-22,CUST1556,32.0,M,Ahmedabad,Mixer Grinder,Home & Kitchen,3518.31,5,0,Cash On Delivery,Delivered,2.0,Gujarat,8.0,17591.55
 1639,ORD101907,2024-02-29,CUST1791,39.0,M,Chennai,Hair Dryer,Beauty,1482.82,1,15,Upi,Delivered,3.0,Tamil Nadu,4.0,1260.4
 1640,ORD100273,2024-12-16,CUST1250,34.0,M,Delhi,Power Bank,Electronics,1282.69,2,0,Credit Card,Delivered,4.0,Delhi,8.0,2565.38
@@ -1701,7 +1689,6 @@
 1705,ORD101259,2024-10-20,CUST1432,27.0,M,Bengaluru,Face Wash,Beauty,293.52,2,5,Credit Card,Delivered,1.0,Karnataka,2.0,557.69
 1706,ORD100809,2024-12-30,CUST1164,30.0,F,Pune,Wireless Earbuds,Electronics,1864.2,2,5,Cash On Delivery,Delivered,2.0,Maharashtra,6.0,3541.98
 1707,ORD101049,2024-02-13,CUST1666,25.0,M,Chennai,Bedsheet Set,Home & Kitchen,975.05,2,15,Upi,Delivered,4.0,Tamil Nadu,2.0,1657.58
-1708,ORD100107,2024-08-31,CUST1717,34.0,M,Chennai,Denim Jeans,Fashion,1510.39,-1,0,Upi,Delivered,2.0,Tamil Nadu,8.0,1510.39
 1709,ORD100665,2024-09-11,CUST1191,44.0,M,Mumbai,Water Bottle,Home & Kitchen,395.43,5,5,Cash On Delivery,Delivered,5.0,Maharashtra,6.0,1878.29
 1710,ORD100509,2024-03-27,CUST2199,38.0,F,Delhi,Bedsheet Set,Home & Kitchen,899.34,3,0,Debit Card,Delivered,1.0,Delhi,7.0,2698.02
 1711,ORD101640,2024-09-21,CUST1855,24.0,F,Bengaluru,Water Bottle,Home & Kitchen,378.18,1,10,Debit Card,Delivered,4.0,Karnataka,8.0,340.36
@@ -1784,7 +1771,6 @@
 1789,ORD101169,2024-12-01,CUST1404,50.0,M,Bengaluru,Fountain Pen,Stationery,428.15,2,5,Upi,Delivered,5.0,Karnataka,8.0,813.48
 1790,ORD102135,2024-11-02,CUST1158,36.0,M,Nagpur,Mixer Grinder,Home & Kitchen,3263.65,1,5,Upi,Delivered,4.0,Maharashtra,2.0,3100.47
 1791,ORD101503,2024-04-28,CUST1404,27.0,F,Ahmedabad,Denim Jeans,Fashion,1697.62,3,20,Credit Card,Delivered,4.0,Gujarat,1.0,4074.29
-1792,ORD101362,2024-05-08,CUST1456,48.0,M,Mumbai,Non-stick Cookware,Home & Kitchen,1734.17,-1,20,Credit Card,Delivered,5.0,Maharashtra,5.0,4162.01
 1793,ORD102462,2024-06-22,CUST1686,18.0,M,Jaipur,Bedsheet Set,Home & Kitchen,1008.67,3,0,Credit Card,Delivered,5.0,Rajasthan,6.0,3026.01
 1794,ORD100148,2024-10-27,CUST2052,31.0,M,Chennai,Wireless Earbuds,Electronics,1822.68,1,10,Credit Card,Delivered,5.0,Tamil Nadu,5.0,1640.41
 1795,ORD100303,2024-11-23,CUST1803,26.0,M,Pune,Men's T-Shirt,Fashion,610.03,2,0,Credit Card,Delivered,5.0,Maharashtra,5.0,1220.06
@@ -1808,7 +1794,6 @@
 1813,ORD101883,2024-11-05,CUST1790,30.0,M,Bengaluru,Backpack,Fashion,1215.88,1,10,Upi,Delivered,5.0,Karnataka,8.0,1094.29
 1814,ORD101596,2024-10-08,CUST1018,41.0,F,Hyderabad,Bedsheet Set,Home & Kitchen,1015.0,3,0,Credit Card,Delivered,3.0,Telangana,2.0,3045.0
 1815,ORD101479,2024-06-01,CUST1088,36.0,F,Delhi,Smartwatch,Electronics,3178.89,3,10,Net Banking,Delivered,5.0,Delhi,6.0,8583.0
-1816,ORD101928,2024-03-07,CUST1702,22.0,F,Bengaluru,Mixer Grinder,Home & Kitchen,3167.3,-1,15,Cash On Delivery,Delivered,5.0,Karnataka,3.0,2692.2
 1817,ORD102580,2024-05-20,CUST1088,18.0,M,Hyderabad,Notebook Pack,Stationery,257.94,2,15,Upi,Delivered,5.0,Telangana,6.0,438.5
 1818,ORD101529,2024-12-02,CUST1751,36.0,F,Hyderabad,Moisturiser,Beauty,463.65,2,5,Credit Card,Delivered,4.0,Telangana,7.0,880.94
 1819,ORD100902,2024-03-21,CUST1470,43.0,F,Bengaluru,Notebook Pack,Stationery,258.11,1,5,Cash On Delivery,Delivered,4.0,Karnataka,2.0,245.2
@@ -1895,11 +1880,9 @@
 1900,ORD100591,2024-11-26,CUST1690,36.0,F,Mumbai,Water Bottle,Home & Kitchen,397.56,2,0,Debit Card,Delivered,2.0,Maharashtra,3.0,795.12
 1901,ORD102578,2024-10-08,CUST2058,26.0,M,Jaipur,Moisturiser,Beauty,500.82,3,15,Credit Card,Delivered,5.0,Rajasthan,3.0,1277.09
 1902,ORD102576,2024-04-09,CUST1309,40.0,M,Chennai,Smartwatch,Electronics,3236.38,3,20,Credit Card,Delivered,4.0,Tamil Nadu,8.0,7767.31
-1903,ORD102299,2024-11-22,CUST1126,26.0,M,Delhi,Mixer Grinder,Home & Kitchen,3133.43,-1,20,Cash On Delivery,Delivered,4.0,Delhi,8.0,2506.74
 1904,ORD102638,2024-02-25,CUST1046,32.0,M,Jaipur,Face Wash,Beauty,273.57,1,0,Upi,Returned,4.0,Rajasthan,1.0,273.57
 1905,ORD102920,2024-04-29,CUST2023,29.0,F,Bengaluru,Backpack,Fashion,1335.97,2,15,Debit Card,Delivered,3.0,Karnataka,1.0,2271.15
 1906,ORD101957,2024-07-13,CUST1721,25.0,M,Jaipur,Backpack,Fashion,1332.27,2,30,Upi,Delivered,5.0,Rajasthan,4.0,1865.18
-1907,ORD100982,2024-10-31,CUST1712,24.0,M,Jaipur,Denim Jeans,Fashion,1514.59,-1,0,Upi,Delivered,2.0,Rajasthan,5.0,6058.36
 1908,ORD100706,2024-01-03,CUST1741,36.0,M,Jaipur,Hair Dryer,Beauty,1402.62,1,0,Cash On Delivery,Delivered,1.0,Rajasthan,2.0,1402.62
 1909,ORD101687,2024-05-29,CUST1967,31.0,F,Delhi,Water Bottle,Home & Kitchen,432.81,1,15,Upi,Delivered,3.0,Delhi,6.0,367.89
 1910,ORD102679,2024-05-17,CUST1922,31.0,M,Mumbai,Smartwatch,Electronics,3315.89,1,0,Credit Card,Delivered,4.0,Maharashtra,7.0,3315.89
@@ -2045,7 +2028,6 @@
 2050,ORD100174,2024-09-12,CUST1123,34.0,F,Hyderabad,Water Bottle,Home & Kitchen,382.84,1,20,Cash On Delivery,Delivered,5.0,Telangana,4.0,306.27
 2051,ORD100245,2024-01-31,CUST1160,42.0,F,Bengaluru,Men's T-Shirt,Fashion,634.75,2,10,Upi,Delivered,4.0,Karnataka,2.0,1142.55
 2052,ORD101080,2024-10-19,CUST1759,37.0,F,Pune,Backpack,Fashion,1277.55,1,30,Credit Card,Delivered,4.0,Maharashtra,2.0,894.28
-2053,ORD101654,2024-02-27,CUST1094,38.0,M,Ahmedabad,Bluetooth Speaker,Electronics,2138.65,-1,0,Cash On Delivery,Delivered,4.0,Gujarat,3.0,8554.6
 2054,ORD101100,2024-06-24,CUST2178,32.0,F,Mumbai,Hair Dryer,Beauty,1497.28,2,5,Debit Card,Delivered,5.0,Maharashtra,4.0,2844.83
 2055,ORD100144,2024-12-29,CUST1400,45.0,F,Ahmedabad,Face Wash,Beauty,325.9,1,0,Cash On Delivery,Delivered,3.0,Gujarat,1.0,325.9
 2056,ORD100145,2024-11-08,CUST1542,38.0,M,Bengaluru,Denim Jeans,Fashion,1702.93,1,20,Cash On Delivery,Delivered,5.0,Karnataka,7.0,1362.34
@@ -2151,7 +2133,6 @@
 2159,ORD100814,2024-10-11,CUST1778,36.0,F,Hyderabad,Wireless Earbuds,Electronics,2118.22,1,0,Upi,Delivered,4.0,Telangana,3.0,2118.22
 2160,ORD101265,2024-01-14,CUST1380,36.0,M,Hyderabad,Power Bank,Electronics,1268.7,1,5,Upi,Delivered,3.0,Telangana,3.0,1205.27
 2161,ORD100342,2024-11-03,CUST1752,18.0,F,Kolkata,Men's T-Shirt,Fashion,628.21,3,5,Upi,Delivered,1.0,West Bengal,6.0,1790.4
-2162,ORD101214,2024-01-28,CUST1868,42.0,F,Jaipur,Power Bank,Electronics,1301.85,-1,0,Upi,Returned,5.0,Rajasthan,6.0,1301.85
 2163,ORD100966,2024-08-08,CUST1576,48.0,M,Hyderabad,Mixer Grinder,Home & Kitchen,3515.04,5,0,Upi,Delivered,4.0,Telangana,5.0,17575.2
 2164,ORD100695,2024-04-02,CUST1293,38.0,F,Pune,Wireless Earbuds,Electronics,2069.62,2,10,Cash On Delivery,Returned,4.0,Maharashtra,6.0,3725.32
 2165,ORD102121,2024-12-14,CUST2062,37.0,M,Chennai,Women's Kurti,Fashion,885.54,2,0,Upi,Delivered,4.0,Tamil Nadu,2.0,1771.08
@@ -2256,7 +2237,6 @@
 2264,ORD102278,2024-05-14,CUST1972,18.0,M,Ahmedabad,Face Wash,Beauty,298.16,1,10,Credit Card,Delivered,4.0,Gujarat,6.0,268.34
 2265,ORD102231,2024-01-26,CUST1659,37.0,F,Pune,Men's T-Shirt,Fashion,604.87,3,5,Upi,Returned,4.0,Maharashtra,3.0,1723.88
 2266,ORD100098,2024-08-21,CUST2181,37.0,M,Bengaluru,Running Shoes,Fashion,2514.17,1,10,Credit Card,Delivered,5.0,Karnataka,2.0,2262.75
-2267,ORD100873,2024-02-15,CUST1637,39.0,M,Bengaluru,Fountain Pen,Stationery,426.27,-1,15,Net Banking,Delivered,5.0,Karnataka,7.0,1449.32
 2268,ORD102093,2024-10-21,CUST2164,36.0,M,Delhi,Bluetooth Speaker,Electronics,2414.31,1,0,Upi,Delivered,4.0,Delhi,2.0,2414.31
 2269,ORD102446,2024-10-10,CUST1019,37.0,M,Kolkata,Backpack,Fashion,1288.49,4,20,Upi,Delivered,4.0,West Bengal,4.0,4123.17
 2270,ORD100475,2024-10-14,CUST1706,46.0,M,Mumbai,Face Wash,Beauty,311.34,1,0,Upi,Delivered,5.0,Maharashtra,5.0,311.34
@@ -2277,7 +2257,6 @@
 2285,ORD101100,2024-06-24,CUST2178,32.0,F,Mumbai,Hair Dryer,Beauty,1497.28,2,5,Debit Card,Delivered,5.0,Maharashtra,4.0,2844.83
 2286,ORD101207,2024-09-20,CUST1271,18.0,F,Mumbai,Water Bottle,Home & Kitchen,404.22,3,10,Upi,Delivered,2.0,Maharashtra,8.0,1091.39
 2287,ORD102295,2024-10-20,CUST1553,24.0,F,Mumbai,Notebook Pack,Stationery,244.58,4,0,Credit Card,Delivered,1.0,Maharashtra,7.0,978.32
-2288,ORD101843,2024-10-16,CUST1664,25.0,M,Chennai,Non-stick Cookware,Home & Kitchen,2019.19,-1,0,Upi,Delivered,5.0,Tamil Nadu,8.0,2019.19
 2289,ORD101848,2024-07-09,CUST1367,23.0,M,Kolkata,Wireless Earbuds,Electronics,2003.14,3,15,Credit Card,Delivered,3.0,West Bengal,2.0,5108.01
 2290,ORD102524,2024-01-23,CUST1833,20.0,M,Ahmedabad,Men's T-Shirt,Fashion,608.43,2,0,Cash On Delivery,Delivered,3.0,Gujarat,1.0,1216.86
 2291,ORD101694,2024-02-28,CUST2063,23.0,M,Nagpur,Backpack,Fashion,1177.22,2,20,Net Banking,Delivered,5.0,Maharashtra,7.0,1883.55
